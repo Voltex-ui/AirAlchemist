@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Air Alchemist</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🌬️ Air Alchemist</h1>
+    <p class="subtitle">Real-time Air Quality Monitoring</p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Temperature</h3>
+        <p><span id="temp">--</span> °C</p>
+      </div>
+
+      <div class="card">
+        <h3>Humidity</h3>
+        <p><span id="hum">--</span> %</p>
+      </div>
+
+      <div class="card">
+        <h3>Pressure</h3>
+        <p><span id="pres">--</span> hPa</p>
+      </div>
+
+      <div class="card">
+        <h3>Gas</h3>
+        <p><span id="gas">--</span> kΩ</p>
+      </div>
+
+      <div class="card">
+        <h3>AQI</h3>
+        <p><span id="aqi">--</span></p>
+      </div>
+
+      <div class="card">
+        <h3>VOC</h3>
+        <p><span id="voc">--</span> ppb</p>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h2>📊 Sensor Graph</h2>
+      <select id="metricSelect">
+        <option value="field1">Temperature</option>
+        <option value="field2">Humidity</option>
+        <option value="field3">Pressure</option>
+        <option value="field4">Gas</option>
+        <option value="field5">AQI</option>
+        <option value="field6">VOC</option>
+      </select>
+      <canvas id="chart"></canvas>
+    </div>
+
+    <div class="panel">
+      <h2>📋 Recent Data</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Time</th>
+            <th>Temp</th>
+            <th>Hum</th>
+            <th>Pres</th>
+            <th>Gas</th>
+            <th>AQI</th>
+            <th>VOC</th>
+          </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
